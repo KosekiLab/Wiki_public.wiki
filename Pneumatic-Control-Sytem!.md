@@ -5,3 +5,13 @@
 きちんとモデル化するなら空気の圧縮性についての流体力学の知識も必要
 # 論文
 
+# センサの変換係数
+ - キーエンスの流量計 
+電流出力なので250Ωの抵抗をつけた場合以下の式 取扱説明書p.6参照  
+(流量)[L/min] = 25 * (電圧)[V] -25  
+GitHub\Pneumatic-Setup\massflowrate_control\mdot_feedback\C Language\Libraries\v2sensor  
+ - SMCの流量計  
+(流量)[L/min] = 12.5* (電圧) - 12.5
+ - 圧力センサ
+(圧力)[MPa] = 1*（電圧）/20
+
