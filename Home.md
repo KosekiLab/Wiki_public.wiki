@@ -1,4 +1,4 @@
-Welcome to the Wiki_public wiki!
+Welcome to the Wiki_public wiki!  
 まず，ご自分のGithubアカウントにサインインしてください。  
 先輩に頼んでKosekiLabにinviteしてもらうとprivateのページも見られるようになります。
 
