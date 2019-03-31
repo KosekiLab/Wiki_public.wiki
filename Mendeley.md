@@ -29,5 +29,3 @@ PDF本体，書誌情報はもちろん，ハイライトやノート，自分�
 
 # 文字化け対策
 日本語論文が□などで置き変わってしまう場合ば，Microsoft Officeをインストールしましょう。
-
-Edited: Wataru Ohnishi by [Markdown here](https://chrome.google.com/webstore/detail/markdown-here/elifhakcjgalahccnjkneoccemfahfoa)
