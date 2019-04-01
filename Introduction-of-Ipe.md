@@ -186,6 +186,11 @@ TeXインストーラ3(w32tex)と相性が悪い問題があり，コンパイ�
 2. TeX Liveのディレクトリを指定。例: `IPELATEXPATH=C:\texlive\2017\bin\win32`
 
 
+# Ipeで電気回路図を書く
+Ipeで電気回路図を書く拡張機能が三好により製作されました。
+[IpeTikZcircuit](https://github.com/threegirls89/IpeTikZCircuit)をご覧ください。
+
+
 # 参考サイト
 
 ## 英語
