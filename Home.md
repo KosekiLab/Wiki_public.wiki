@@ -2,7 +2,7 @@
 [内部向けWiki](https://github.com/KosekiLab/Wiki_private/wiki)を見るためには，先輩に頼んでKosekiLabにinviteしてもらってください。
 
 # 環境構築
-* [[新人向け環境構築|環境構築]](privateのページあり)
+* [[新人向け環境構築|環境構築]] (privateのページあり)
 * [[Introduction of Ipe|Introduction of Ipe]]
 * [[LaTeX Overview|LaTeX Overview]]
 * [[MATLAB tips|MATLAB tips]]
