@@ -7,8 +7,9 @@
 * [[LaTeX Overview|LaTeX Overview]]
 * [[MATLAB tips|MATLAB tips]]
 * [[Mendeley|Mendeley]]
-* [[Slack for education|Slackアカデミック版の申請]]
+
 # 有用情報
 * [[教科書|教科書]]
 * [[PowerPointによるスライドの作り方|PowerPointによるスライドの作り方]]
 * [[発表資料作成時のポイント|発表資料作成時のポイント]]
+* [[Slack for education|Slackアカデミック版の申請]]
